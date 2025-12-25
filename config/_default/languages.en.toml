@@ -1,0 +1,33 @@
+languageCode = "en"
+languageName = "English"
+languageDirection = "ltr"
+weight = 1
+
+title = "hanskarlo.github.io"
+# copyright = "Copy, _right?_ :thinking_face:"
+
+[params]
+  dateFormat = "2 January 2006"
+
+  mainSections = ["about", "tutorials"]
+  description = ""
+
+[params.author]
+  name = "Hans Jarales"
+  image = "portrait.jpg"
+  headline = "MSc ECE (BME), E.I.T."
+  bio = "Embedded Systems (Hardware/Firmware) Design, Robotics Software, Cosmic Horror Enthusiast"
+  links = [
+    { email = "mailto:hansjarales@gmail.com" },
+  #   { link = "https://link-to-some-website.com/" },
+  #   { discord = "https://discord.gg/invitecode" },
+    { github = "https://github.com/hanskarlo" },
+  #   { google-scholar = "https://scholar.google.com/citations?user=user-id" },
+    { linkedin = "https://linkedin.com/in/hansjarales" },
+  #   { medium = "https://medium.com/username" },
+  #   { reddit = "https://reddit.com/user/username" },
+  #   { researchgate = "https://www.researchgate.net/profile/username" },
+  #   { steam = "https://steamcommunity.com/profiles/userid" },
+  #   { twitch = "https://twitch.tv/username" },
+  #   { whatsapp = "https://wa.me/phone-number" },
+  ]

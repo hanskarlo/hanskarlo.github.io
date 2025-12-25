@@ -1,0 +1,12 @@
+[hugoVersion]
+  extended = true
+  min = "0.87.0"
+
+[[imports]]
+  path = "congo"
+
+[[imports]]
+  path = "hugo-embed-pdf-shortcode"
+
+[[imports]]
+  path = "hugo-admonitions"
