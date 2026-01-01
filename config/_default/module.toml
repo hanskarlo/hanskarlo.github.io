@@ -10,3 +10,6 @@
 
 [[imports]]
   path = "hugo-admonitions"
+
+[[imports]]
+  path = "plugin-glightbox"
