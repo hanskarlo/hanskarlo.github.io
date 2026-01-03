@@ -20,10 +20,10 @@ title = "hanskarlo.github.io"
   links = [
     { email = "mailto:hansjarales@gmail.com" },
   #   { link = "https://link-to-some-website.com/" },
-  #   { discord = "https://discord.gg/invitecode" },
-    { github = "https://github.com/hanskarlo" },
-  #   { google-scholar = "https://scholar.google.com/citations?user=user-id" },
     { linkedin = "https://linkedin.com/in/hansjarales" },
+    { github = "https://github.com/hanskarlo" },
+    { discord = "https://discord.com/users/240289640450490371" },
+  #   { google-scholar = "https://scholar.google.com/citations?user=user-id" },
   #   { medium = "https://medium.com/username" },
   #   { reddit = "https://reddit.com/user/username" },
   #   { researchgate = "https://www.researchgate.net/profile/username" },
