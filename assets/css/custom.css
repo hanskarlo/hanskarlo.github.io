@@ -1,0 +1,12 @@
+.max-w-7xl {
+	max-width: 100rem !important;
+}
+.max-w-prose {
+	max-width: 100ch !important;
+}
+
+@media(min-width: 640px) {
+	[dir="rtl"] .prose ol > li, [dir="ltr"] .ltr\:sm\:mr-7 {
+		margin-right: 0.75rem !important;
+	}
+}
